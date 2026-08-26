@@ -1,0 +1,20 @@
+{
+  "name": "xior-availability-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Low-frequency availability monitor for Xior Kronehoefstraat",
+  "scripts": {
+    "check": "node monitor.mjs",
+    "check:dry": "node monitor.mjs --dry-run --json",
+    "dashboard": "node dashboard-server.mjs",
+    "setup": "XIOR_HEADLESS=false XIOR_VERIFICATION_WAIT_MS=300000 node monitor.mjs --dry-run --json",
+    "test": "node --test monitor.test.mjs dashboard-server.test.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.62.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

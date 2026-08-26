@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="dark">
+    <title>Kronehoefstraat Watch</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Kronehoefstraat Watch home">
+          <span class="brand-mark">KW</span>
+          <span>Kronehoefstraat Watch</span>
+        </a>
+        <a class="property-link" data-property-link target="_blank" rel="noreferrer">Open property <span>↗</span></a>
+      </header>
+
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Eindhoven · student housing</p>
+          <h1>Room availability,<br><em>without the refresh loop.</em></h1>
+          <p class="lede">The monitor checks Xior every ten minutes. This page refreshes automatically and notifications only fire when a room opens.</p>
+        </div>
+        <div class="pulse-card" id="health-card">
+          <div class="radar"><span></span><i></i></div>
+          <div>
+            <p class="label">Monitor status</p>
+            <p class="health-value" id="health-value">Loading…</p>
+            <p class="muted" id="health-detail">Connecting to the local monitor</p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="rooms-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Live room types</p>
+            <h2 id="rooms-title">Kronehoefstraat</h2>
+          </div>
+          <div class="last-check"><span>Last confirmed check</span><strong id="last-check">—</strong></div>
+        </div>
+        <div class="room-grid" id="room-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="activity" aria-labelledby="activity-title">
+        <div class="section-heading compact">
+          <div>
+            <p class="eyebrow">Recent activity</p>
+            <h2 id="activity-title">Check history</h2>
+          </div>
+          <span class="auto-refresh">Auto-refresh · 30 sec</span>
+        </div>
+        <div class="timeline" id="timeline"></div>
+      </section>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

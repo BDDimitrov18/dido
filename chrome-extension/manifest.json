@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Xior Kronehoefstraat Watch",
+  "version": "1.0.0",
+  "description": "Checks the Xior Kronehoefstraat booking widget every ten minutes and updates the local dashboard.",
+  "permissions": ["alarms", "notifications", "storage", "tabs"],
+  "host_permissions": [
+    "https://www.xiorstudenthousing.eu/*",
+    "http://127.0.0.1:4317/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.xiorstudenthousing.eu/netherlands/eindhoven/kronehoefstraat-student-accommodation/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
